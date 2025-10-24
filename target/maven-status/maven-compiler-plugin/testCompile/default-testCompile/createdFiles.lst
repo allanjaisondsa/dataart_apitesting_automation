@@ -1,0 +1,5 @@
+com\example\tests\DeleteUserTest.class
+com\example\tests\CreateUserTest.class
+com\example\tests\GetUserTest.class
+com\example\utils\TestBase.class
+com\example\tests\UpdateUserTest.class

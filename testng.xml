@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="PetStore User API Tests">
+    <test name="User CRUD Tests">
+        <classes>
+            <class name="com.example.tests.CreateUserTest"/>
+            <class name="com.example.tests.GetUserTest"/>
+            <class name="com.example.tests.UpdateUserTest"/>
+            <class name="com.example.tests.DeleteUserTest"/>
+        </classes>
+    </test>
+</suite>
